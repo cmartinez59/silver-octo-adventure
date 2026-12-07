@@ -1,3 +1,4 @@
 ---
 title: Packing
+date: 2026-12-07
 ---

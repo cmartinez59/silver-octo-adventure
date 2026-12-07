@@ -1,3 +1,8 @@
+---
+title: Booking-Accommodations
+date: 2026-12-07
+---
+
 # Booking Accommodations
 
 Finding a comfortable and affordable place to stay is an important part of travel planning. Accommodations affect the overall travel experience and can have a major impact on a travel budget. 

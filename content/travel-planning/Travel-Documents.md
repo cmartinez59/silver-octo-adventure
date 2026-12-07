@@ -1,3 +1,9 @@
+---
+title: Travel-Documents
+date: 2026-12-07
+---
+
+
 # Travel Documents
 
 Travel documents are necessary for a successful trip. Having the correct paperwork prepared ahead of time can help avoid delays and complications.

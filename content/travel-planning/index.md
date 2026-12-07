@@ -1,5 +1,6 @@
 ---
 title: Travel Planning
+date: 2026-12-07
 ---
 
 # Travel Planning

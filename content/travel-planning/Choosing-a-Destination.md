@@ -1,3 +1,8 @@
+---
+title: Choosing-a-Destination
+date: 2026-12-07
+---
+
 # Choosing a Destination
 
 Choosing where to travel is one of my favorite parts of planning a trip. Because I love to travel, there are so many places to visit, and each destination offers different things. Before I select a destination, I always think about my budget, the time I have available, and what I enjoy doing.

@@ -1,3 +1,8 @@
+---
+title: Creating-an-Itinerary
+date: 2026-12-07
+---
+
 # Creating an Itinerary
 
 An itinerary helps organize a trip by keeping important information in one place. I find that having a basic plan helps reduce stress and allows me to make better use of my time for traveling. Plus I can make sure I get to see all my favorite spots. 

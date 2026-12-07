@@ -1,3 +1,8 @@
+---
+title: Budgeting-for-a-Trip
+date: 2026-12-07
+---
+
 # Budgeting for a Trip
 
 Creating a budget is one of the most important parts of planning a trip. A travel budget helps me understand how much I can spend and prevents unexpected financial stress while traveling.  Unless money is no object, a budget is necessary. 
